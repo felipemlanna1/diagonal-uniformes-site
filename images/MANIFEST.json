@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "lead_id": "diagonal-uniformes-bh",
+  "generated_at": "2026-07-05T17:30:00Z",
+  "vision_analyzer": "claude-via-read-tool",
+  "logo_real_present": true,
+  "total_images": 20,
+  "total_videos": 0,
+  "source_note": "Assets originais nao encontrados em data/enrichment/diagonal-uniformes-bh (pasta ausente no disco). Rebaixados via Wayback Machine CDX API (snapshot ~2021-12-30/2022 de diagonaluniformes.com.br/wp-content/uploads) e via Facebook Graph API (picture endpoint, facebook.com/diagonaluniformes). 11 imagens do inventario original (esportivos/operacionais/executivo/escolar/medicos-no-brasil/n-icons) foram identificadas como stock generico ou icones de tema WP nao relacionados a marca e descartadas por violar a Exclusion do blueprint ('NENHUM stock de pessoas de escritorio').",
+  "entries": [
+    {
+      "file": "brand/logo-2.png",
+      "kind": "image",
+      "size_kb": 45,
+      "dimensions": "350x110",
+      "content_type": "logo",
+      "subjects": [
+        "monograma TT com cabide",
+        "wordmark DIAGONAL",
+        "UNIFORMES & JALECOS"
+      ],
+      "people_count": 0,
+      "tone": "neutral",
+      "lighting": "n/a (vetor/render sobre fundo transparente)",
+      "color_palette": [
+        "#1c2238",
+        "#8a8f9c",
+        "#c9cdd6"
+      ],
+      "is_logo_or_brand_mark": true,
+      "looks_professional": true,
+      "looks_staged_or_candid": "n/a",
+      "quality_assessment": "Media resolucao (350x110, ~46KB) mas nitida e limpa; suficiente como referencia de fidelidade para o SVG inline (Part E do blueprint), nao para uso em telas grandes sem redesenho.",
+      "fingerprint_summary": "Logo oficial escuro: cabide prateado sobre o T duplo (TT) em cinza-navy, wordmark 'DIAGONAL' em navy bold condensado e 'UNIFORMES & JALECOS' em cinza abaixo.",
+      "recommended_sections": [
+        "masthead",
+        "s8_arremate"
+      ],
+      "do_not_use_for": [
+        "fundo navy (baixo contraste - usar logobranca.png)",
+        "hero S1 (a etiqueta usa o monograma redesenhado, nao este raster)"
+      ]
+    },
+    {
+      "file": "brand/logobranca.png",
+      "kind": "image",
+      "size_kb": 11,
+      "dimensions": "350x110",
+      "content_type": "logo",
+      "subjects": [
+        "monograma TT com cabide (variante branca)",
+        "wordmark DIAGONAL branco"
+      ],
+      "people_count": 0,
+      "tone": "neutral",
+      "lighting": "n/a",
+      "color_palette": [
+        "#fdfdfb",
+        "transparent"
+      ],
+      "is_logo_or_brand_mark": true,
+      "looks_professional": true,
+      "looks_staged_or_candid": "n/a",
+      "quality_assessment": "PNG branco sobre transparente (aparece em branco quando pre-visualizado sobre fundo claro) — correto para uso sobre --navy-diagonal/--navy-porao; validar contraste ao compor no masthead/S8.",
+      "fingerprint_summary": "Versao branca do logo, feita para navy/fundos escuros; mesmo desenho de logo-2.png em label-white.",
+      "recommended_sections": [
+        "s8_arremate"
+      ],
+      "do_not_use_for": [
+        "fundos claros (algodao-cru/entretela) - invisivel, usar logo-2.png"
+      ]
+    },
+    {
+      "file": "brand/cropped-icone-270x270.png",
+      "kind": "image",
+      "size_kb": 34,
+      "dimensions": "270x270",
+      "content_type": "logo",
+      "subjects": [
+        "monograma TT isolado com cabide",
+        "sem wordmark"
+      ],
+      "people_count": 0,
+      "tone": "neutral",
+      "lighting": "n/a (ilustracao vetor com sombreado cinza degrade)",
+      "color_palette": [
+        "#7a7a7a",
+        "#bcbcbc",
+        "transparent"
+      ],
+      "is_logo_or_brand_mark": true,
+      "looks_professional": true,
+      "looks_staged_or_candid": "n/a",
+      "quality_assessment": "Melhor resolucao disponivel do monograma isolado (270x270, fundo transparente); GROUND TRUTH de referencia para o traçado SVG inline do MonogramaTT.jsx especificado na Part E do blueprint. Usar este arquivo (nao o 180x180) como base do traçado por ter mais detalhe nas dobras do cabide/gola.",
+      "fingerprint_summary": "So o monograma: uma camisa/gola estilizada formando duplo T, pendurada por um cabide de arame curvo no topo, em cinza degrade.",
+      "recommended_sections": [
+        "reference_only_phase6_svg_tracing"
+      ],
+      "do_not_use_for": [
+        "exibicao direta no site (sera substituido pelo SVG inline redesenhado)"
+      ]
+    },
+    {
+      "file": "brand/cropped-icone-180x180.png",
+      "kind": "image",
+      "size_kb": 18,
+      "dimensions": "180x180",
+      "content_type": "logo",
+      "subjects": [
+        "monograma TT isolado com cabide (favicon)"
+      ],
+      "people_count": 0,
+      "tone": "neutral",
+      "lighting": "n/a",
+      "color_palette": [
+        "#7a7a7a",
+        "#bcbcbc",
+        "transparent"
+      ],
+      "is_logo_or_brand_mark": true,
+      "looks_professional": true,
+      "looks_staged_or_candid": "n/a",
+      "quality_assessment": "Mesma arte do 270x270 em resolucao menor (era o favicon/apple-touch-icon do site antigo); valido para gerar favicon.ico/apple-touch-icon do novo site.",
+      "fingerprint_summary": "Monograma TT com cabide, identico ao 270x270 em resolucao reduzida.",
+      "recommended_sections": [
+        "favicon",
+        "apple-touch-icon"
+      ],
+      "do_not_use_for": [
+        "referencia de traçado SVG (usar o 270x270, mais nitido)"
+      ]
+    },
+    {
+      "file": "brand/facebook-profile-collage.jpg",
+      "kind": "image",
+      "size_kb": 11,
+      "dimensions": "200x200",
+      "content_type": "logo",
+      "subjects": [
+        "logo + wordmark",
+        "collage de 6+ profissionais (medico, executivos, operario, garcom, mecanico, escolar)",
+        "tagline VISTA SUA EMPRESA COMO ELA MERECE",
+        "FACA SEU ORCAMENTO CONOSCO"
+      ],
+      "people_count": 6,
+      "tone": "neutral",
+      "lighting": "misto (fotos de banco compostas em grade)",
+      "color_palette": [
+        "#1c2238",
+        "#ffffff",
+        "#00bcd4"
+      ],
+      "is_logo_or_brand_mark": true,
+      "looks_professional": false,
+      "looks_staged_or_candid": "staged",
+      "quality_assessment": "Baixissima resolucao (200x200, limite do Graph API 'large'); serve apenas como referencia de composicao/paleta historica da marca (confirma navy+wordmark), NUNCA para exibicao no site (blueprint Part F: 'baixa resolucao, nao exibir').",
+      "fingerprint_summary": "Foto de perfil historica do Facebook: logo Diagonal + colagem de fotos de banco de imagem de profissionais das 6 verticais + a tagline herdada, tudo em grade compacta de baixa resolucao.",
+      "recommended_sections": [
+        "reference_only_do_not_display"
+      ],
+      "do_not_use_for": [
+        "qualquer secao visivel do site (resolucao insuficiente + fotos de banco genericas dentro da colagem)"
+      ]
+    },
+    {
+      "file": "fabrica-tecidos-linha-malhas.jpg",
+      "kind": "image",
+      "size_kb": 68,
+      "dimensions": "692x674",
+      "content_type": "product",
+      "subjects": [
+        "rolos de tecido dobrados",
+        "linha de malhas em varias cores",
+        "prateleira de fabrica/showroom",
+        "texto sobreposto 'Linha Malhas'"
+      ],
+      "people_count": 0,
+      "tone": "warm",
+      "lighting": "iluminacao de estudio/showroom, cores saturadas",
+      "color_palette": [
+        "#1c1f2b",
+        "#2e6da4",
+        "#c9d94a",
+        "#c97a3d"
+      ],
+      "is_logo_or_brand_mark": false,
+      "looks_professional": true,
+      "looks_staged_or_candid": "candid",
+      "quality_assessment": "Boa qualidade (692x674, cores nitidas e saturadas); e uma foto REAL do estoque/showroom da propria confeccao (nao stock de banco), com texto 'Linha Malhas' sobreposto do site antigo que deve ser removido/cropado antes do uso.",
+      "fingerprint_summary": "Pilhas de tecido de malha dobrado em dezenas de cores (azul, verde, amarelo, terracota, rosa) empilhadas em prateleira, foto real do proprio estoque da fabrica.",
+      "recommended_sections": [
+        "s4_arara_swatch_reference",
+        "s3_fabrica_nao_revenda"
+      ],
+      "do_not_use_for": [
+        "hero S1 (blueprint exige a etiqueta tipografica, sem foto)",
+        "uso direto sem crop (remover o texto 'Linha Malhas' sobreposto)"
+      ]
+    },
+    {
+      "file": "fabrica-processo-silk-screen.jpg",
+      "kind": "image",
+      "size_kb": 117,
+      "dimensions": "800x506",
+      "content_type": "process_at_work",
+      "subjects": [
+        "mao aplicando rodo de silk-screen",
+        "tinta verde/vermelha",
+        "logo Kappa sendo impresso",
+        "processo de serigrafia"
+      ],
+      "people_count": 1,
+      "tone": "cool",
+      "lighting": "boa, foco nitido no rodo e na tinta",
+      "color_palette": [
+        "#0f0f0f",
+        "#1e8a6e",
+        "#7a1f2b"
+      ],
+      "is_logo_or_brand_mark": false,
+      "looks_professional": true,
+      "looks_staged_or_candid": "candid",
+      "quality_assessment": "Alta nitidez (800x506, foco preciso na acao), foto REAL do processo de silk-screen (mao + rodo + tinta), diretamente relevante para S5 'Bordados e Silks'; e composta em split-image com um crop de logo Kappa bordado a esquerda (esse crop especifico nao deve ser usado por citar marca de terceiro).",
+      "fingerprint_summary": "Uma mao segura um rodo de borracha aplicando tinta verde sobre uma tela de serigrafia estampando um logo esportivo, tecnica de silk-screen manual em processo.",
+      "recommended_sections": [
+        "s5_bordados_e_silks"
+      ],
+      "do_not_use_for": [
+        "usar a imagem inteira sem crop (a metade esquerda mostra logo Kappa de terceiro, marca nao relacionada - cropar so a metade direita com o rodo/tinta)"
+      ]
+    }
+  ],
+  "phase9_realism": {
+    "generated_at": "2026-07-05T21:00:00Z",
+    "note": "Phase 9 (Commercial Realism): 13 fotos REAIS dos sites antigos da propria Diagonal (2016 wpinfor + WordPress 2021, via data/enrichment/real-images) otimizadas com PIL (max 1600px, JPEG q80, metadata stripped). Sistema de tratamento: PRANCHA DE CATALOGO (cor real, peca inteira sobre branco, hairline, chip de tecido) para fotos de produto/trabalho aplicado; DUOTONE navy de evidencia so para registros ambientais de processo (bancada de costura); bg-costura-noturna e textura decorativa (sem claim de evidencia). Swatches Pexels aposentados em stock/swatches-pexels-aposentados. Banidas por triagem visual: pic20/pic26 (stock office-people, nao batem com a triagem do orquestrador), banner1/2/3/5/6, medicos-no-Brasil, fundo4, img-01, escolar.jpeg, esportivos, esportivo-2, executivo-2, operacionais, pic11/pic2/pic18/pic25; banner4 usado APENAS no crop do calcao central (sem marcas de terceiros visiveis - as camisas Nike/Dresch do mesmo banner NAO entram).",
+    "files": {
+      "catalog/jaleco-feminino-oxford.jpg": "S4 Hospitalar & Jalecos + thumb S1 (fonte: jaleco1maior.jpg)",
+      "catalog/executivo-blazer-colete.jpg": "S4 Executivo (fonte: admmaior1.jpg)",
+      "catalog/operacional-macacao-brim.jpg": "S4 Operacional (fonte: opeacionalmaor4.jpg)",
+      "catalog/escolar-calca-brasao-bordado.jpg": "S4 Escolar - brasao real bordado (fonte: escolamaior2.jpg)",
+      "catalog/esportivo-calcao-listrado.jpg": "S4 Esportivo (fonte: banner4.jpg crop 640,40,920,500 - sem logos de terceiros)",
+      "real-work/bordado-logomarca-fio.jpg": "S5 especime bordado - logo esportivo bordado em fio (fonte: silk.jpg metade esquerda)",
+      "real-work/polos-logomarca-bordada.jpg": "S5 prancha bordado + thumb S1 (fonte: promomaior2.jpg)",
+      "real-work/colete-operacional-bordado.jpg": "S5 prancha bordado (fonte: opeacionalmaor2.jpg)",
+      "real-work/jaqueta-escolar-bordada.jpg": "S5 prancha bordado + thumb S1 (fonte: escolamaior1.jpg)",
+      "real-work/silk-colecao-promocional.jpg": "S5 prancha silk - colecao promocional real (fonte: promomaior1.jpg)",
+      "real-work/regata-estampa-propria.jpg": "S5 prancha silk - marca propria estampada (fonte: promomaior3.jpg)",
+      "real-work/costura-bancada-medida.jpg": "S3 bancada de costura, duotone (fonte: cfb897f3-...-600x500.jpg)",
+      "bg-costura-noturna.jpg": "S5 backdrop decorativo aria-hidden (fonte: bg-02.jpg)"
+    },
+    "portfolio_ethics": "Fotos com logos de clientes sao uso de portfolio (mostrar OK); o TEXTO nunca nomeia clientes."
+  }
+}
